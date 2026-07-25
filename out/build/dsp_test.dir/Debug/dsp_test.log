@@ -1,0 +1,14 @@
+﻿  main_test.c
+  pipeline.c
+  biquad.c
+  low_pass.c
+  band_pass.c
+  high_pass.c
+  equalizer.c
+  gain.c
+  delay.c
+  limiter.c
+  Generating Code...
+  dsp_test.vcxproj -> D:\dsp-audio-project\out\build\Debug\dsp_test.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

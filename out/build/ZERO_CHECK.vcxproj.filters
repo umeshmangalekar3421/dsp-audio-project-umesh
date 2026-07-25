@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\dsp-audio-project\out\build\CMakeFiles\e4cc2e43ea971e7e8c74bec1687fdd4b\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2C179C74-8641-30D3-BFC3-C91DFE2D1866}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

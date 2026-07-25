@@ -1,0 +1,3 @@
+D:/dsp-audio-project/build/CMakeFiles/dsp_test.dir
+D:/dsp-audio-project/build/CMakeFiles/edit_cache.dir
+D:/dsp-audio-project/build/CMakeFiles/rebuild_cache.dir

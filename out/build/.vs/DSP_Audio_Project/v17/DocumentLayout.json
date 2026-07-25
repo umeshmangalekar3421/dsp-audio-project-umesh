@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dsp-audio-project\\out\\build\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{983EBC6E-C36F-3C81-AF9E-9DC47FFBD8AE}|dsp_test.vcxproj|D:\\dsp-audio-project\\src\\main_test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main_test.c",
+              "DocumentMoniker": "D:\\dsp-audio-project\\src\\main_test.c",
+              "RelativeDocumentMoniker": "..\\..\\src\\main_test.c",
+              "ToolTip": "D:\\dsp-audio-project\\src\\main_test.c",
+              "RelativeToolTip": "..\\..\\src\\main_test.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-06-26T12:52:56.716Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

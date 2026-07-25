@@ -1,0 +1,3 @@
+D:/dsp-audio-project/out/build/CMakeFiles/dsp_test.dir
+D:/dsp-audio-project/out/build/CMakeFiles/ALL_BUILD.dir
+D:/dsp-audio-project/out/build/CMakeFiles/ZERO_CHECK.dir

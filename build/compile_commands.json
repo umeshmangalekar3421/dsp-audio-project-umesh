@@ -1,0 +1,62 @@
+[
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\main_test.c.obj -c D:\\dsp-audio-project\\src\\main_test.c",
+  "file": "D:\\dsp-audio-project\\src\\main_test.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\main_test.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\pipeline.c.obj -c D:\\dsp-audio-project\\src\\pipeline.c",
+  "file": "D:\\dsp-audio-project\\src\\pipeline.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\pipeline.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\biquad.c.obj -c D:\\dsp-audio-project\\src\\biquad.c",
+  "file": "D:\\dsp-audio-project\\src\\biquad.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\biquad.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\low_pass.c.obj -c D:\\dsp-audio-project\\src\\low_pass.c",
+  "file": "D:\\dsp-audio-project\\src\\low_pass.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\low_pass.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\band_pass.c.obj -c D:\\dsp-audio-project\\src\\band_pass.c",
+  "file": "D:\\dsp-audio-project\\src\\band_pass.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\band_pass.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\high_pass.c.obj -c D:\\dsp-audio-project\\src\\high_pass.c",
+  "file": "D:\\dsp-audio-project\\src\\high_pass.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\high_pass.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\equalizer.c.obj -c D:\\dsp-audio-project\\src\\equalizer.c",
+  "file": "D:\\dsp-audio-project\\src\\equalizer.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\equalizer.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\gain.c.obj -c D:\\dsp-audio-project\\src\\gain.c",
+  "file": "D:\\dsp-audio-project\\src\\gain.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\gain.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\delay.c.obj -c D:\\dsp-audio-project\\src\\delay.c",
+  "file": "D:\\dsp-audio-project\\src\\delay.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\delay.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\limiter.c.obj -c D:\\dsp-audio-project\\src\\limiter.c",
+  "file": "D:\\dsp-audio-project\\src\\limiter.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\limiter.c.obj"
+}
+]

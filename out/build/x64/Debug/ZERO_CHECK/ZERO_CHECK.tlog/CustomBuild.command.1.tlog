@@ -1,0 +1,10 @@
+^D:\DSP-AUDIO-PROJECT\OUT\BUILD\CMAKEFILES\E4CC2E43EA971E7E8C74BEC1687FDD4B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/dsp-audio-project -BD:/dsp-audio-project/out/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/dsp-audio-project/out/build/DSP_Audio_Project.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
