@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Results Dashboard - Dark Mode</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+        
+        .summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .summary-card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+            border-left: 4px solid;
+        }
+        
+        .summary-card.total {
+            border-left-color: #3b82f6;
+        }
+        
+        .summary-card.passed {
+            border-left-color: #10b981;
+        }
+        
+        .summary-card.failed {
+            border-left-color: #ef4444;
+        }
+        
+        .summary-card.errors {
+            border-left-color: #f59e0b;
+        }
+        
+        .summary-card.skipped {
+            border-left-color: #64748b;
+        }
+        
+        .summary-card h3 {
+            font-size: 0.9em;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 10px;
+        }
+        
+        .summary-card .value {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #f1f5f9;
+        }
+
+        .summary-card .subvalue {
+            margin-top: 4px;
+            font-size: 0.9em;
+            color: #94a3b8;
+        }
+        
+        .pass-rate {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .pass-rate-bar {
+            display: flex;
+            gap: 0;
+            height: 40px;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #334155;
+        }
+        
+        .pass-rate-segment {
+            flex: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: 0.9em;
+            transition: flex 0.3s ease;
+            min-width: 40px;
+        }
+        
+        .pass-rate-segment.passed {
+            background: #10b981;
+        }
+        
+        .pass-rate-segment.failed {
+            background: #ef4444;
+        }
+        
+        .pass-rate-segment.error {
+            background: #f59e0b;
+        }
+        
+        .pass-rate-segment.skipped {
+            background: #64748b;
+        }
+        
+        .test-results {
+            background: #1e293b;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        
+        .test-results h2 {
+            padding: 20px;
+            background: #0f172a;
+            border-bottom: 1px solid #334155;
+            color: #f1f5f9;
+        }
+        
+        .filters {
+            padding: 15px 20px;
+            background: #0f172a;
+            border-bottom: 1px solid #334155;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        
+        .filter-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .search-box {
+            padding: 8px 12px;
+            border: 1px solid #475569;
+            border-radius: 5px;
+            font-size: 0.9em;
+            width: 250px;
+            background: #1e293b;
+            color: #e2e8f0;
+            transition: border-color 0.2s;
+        }
+        
+        .search-box:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+        
+        .filter-btn {
+            padding: 8px 16px;
+            border: 1px solid #475569;
+            background: #1e293b;
+            color: #e2e8f0;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: all 0.2s;
+        }
+        
+        .filter-btn:hover {
+            background: #334155;
+        }
+        
+        .filter-btn.active {
+            background: #3b82f6;
+            color: white;
+            border-color: #3b82f6;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        thead {
+            background: #0f172a;
+            position: sticky;
+            top: 0;
+        }
+        
+        th {
+            text-align: left;
+            padding: 15px 20px;
+            font-weight: 600;
+            color: #94a3b8;
+            border-bottom: 2px solid #334155;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        
+        td {
+            padding: 15px 20px;
+            border-bottom: 1px solid #334155;
+            color: #e2e8f0;
+        }
+        
+        tr.passed {
+            background: #064e3b;
+        }
+        
+        tr.failed, tr.error {
+            background: #7f1d1d;
+        }
+        
+        tr.skipped {
+            background: #1e293b;
+            opacity: 0.6;
+        }
+        
+        tr:hover {
+            background: #334155 !important;
+            opacity: 1 !important;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.85em;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        
+        .status-badge.passed {
+            background: #10b981;
+            color: #ecfdf5;
+        }
+        
+        .status-badge.failed, .status-badge.error {
+            background: #ef4444;
+            color: #fef2f2;
+        }
+        
+        .status-badge.skipped {
+            background: #64748b;
+            color: #f1f5f9;
+        }
+        
+        .error-message {
+            margin-top: 8px;
+            padding: 10px;
+            background: #7f1d1d;
+            border-left: 3px solid #ef4444;
+            border-radius: 4px;
+            font-size: 0.9em;
+            color: #fecaca;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .test-output {
+            margin-top: 8px;
+            padding: 10px;
+            background: #0f172a;
+            border-left: 3px solid #3b82f6;
+            border-radius: 4px;
+            font-size: 0.85em;
+            color: #cbd5e1;
+            font-family: 'Courier New', monospace;
+            white-space: pre-wrap;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+        
+        .time {
+            color: #94a3b8;
+            font-size: 0.9em;
+        }
+        
+        .test-class {
+            margin-bottom: 20px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .class-header {
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            color: white;
+            padding: 15px 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            user-select: none;
+            transition: background 0.2s;
+        }
+        
+        .class-header:hover {
+            background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+        }
+        
+        .toggle-icon {
+            display: inline-block;
+            margin-right: 10px;
+            transition: transform 0.2s;
+            font-size: 0.8em;
+        }
+        
+        .class-header.collapsed .toggle-icon {
+            transform: rotate(-90deg);
+        }
+        
+        .class-summary {
+            margin-left: auto;
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        
+        .class-status-bar {
+            display: flex;
+            gap: 0;
+            height: 6px;
+            border-radius: 3px;
+            overflow: hidden;
+            margin-left: 15px;
+            min-width: 100px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .status-segment {
+            flex: 0;
+            transition: flex 0.3s ease;
+        }
+        
+        .status-segment.passed {
+            background: #10b981;
+        }
+        
+        .status-segment.failed {
+            background: #ef4444;
+        }
+        
+        .status-segment.error {
+            background: #f59e0b;
+        }
+        
+        .status-segment.skipped {
+            background: #64748b;
+        }
+        
+        .class-table {
+            width: 100%;
+            background: #1e293b;
+        }
+        
+        .class-table thead tr {
+            background: #0f172a;
+            border-bottom: 2px solid #334155;
+        }
+        
+        .class-table tbody tr:last-child {
+            border-bottom: none;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #64748b;
+            font-size: 0.9em;
+        }
+        
+        details summary {
+            cursor: pointer;
+            color: #60a5fa;
+            margin-top: 5px;
+        }
+        
+        details summary:hover {
+            color: #93c5fd;
+        }
+        
+        @media (max-width: 768px) {
+            .summary {
+                grid-template-columns: 1fr;
+            }
+            
+            table {
+                font-size: 0.9em;
+            }
+            
+            th, td {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CUnit Automated Test Execution</h1>
+            <p class="subtitle">Execution Time: 0.0s</p>
+        </header>
+        
+        <div class="summary">
+                <div class="summary-card total">
+                    <h3>Total Tests</h3>
+                    <div class="value">14</div>
+                    <div class="subvalue">100%</div>
+                </div>
+                <div class="summary-card passed">
+                    <h3>Passed</h3>
+                    <div class="value">14</div>
+                    <div class="subvalue">100.0%</div>
+                </div>
+                <div class="summary-card failed">
+                    <h3>Failed</h3>
+                    <div class="value">0</div>
+                    <div class="subvalue">0.0%</div>
+                </div>
+                <div class="summary-card errors">
+                    <h3>Errors</h3>
+                    <div class="value">0</div>
+                    <div class="subvalue">0.0%</div>
+                </div>
+                <div class="summary-card skipped">
+                    <h3>Skipped</h3>
+                    <div class="value">0</div>
+                    <div class="subvalue">0.0%</div>
+                </div>
+        </div>
+        
+        <div class="pass-rate">
+            <div class="pass-rate-bar">
+                <div class="pass-rate-segment passed" style="flex: 14">14 Passed</div>
+                
+                
+                
+            </div>
+        </div>
+        
+        <div class="test-results">
+            <div class="filters">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterTests('all')">All (14)</button>
+                    <button class="filter-btn" onclick="filterTests('passed')">Passed (14)</button>
+                    <button class="filter-btn" onclick="filterTests('failed')">Failed (0)</button>
+                    <button class="filter-btn" onclick="filterTests('skipped')">Skipped (0)</button>
+                </div>
+                <input type="text" id="searchInput" class="search-box" placeholder="Search by class or test name..." onkeyup="searchTests()">
+            </div>
+            
+            
+            
+                
+                    
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+                
+                
+            
+            
+            
+            <div class="test-class">
+                <div class="class-header" onclick="toggleClass(this)">
+                    <span class="toggle-icon">▼</span>
+                    <strong>CUnit_Suite</strong>
+                    <span class="class-summary">
+                        (14 tests)
+                    </span>
+                    
+                    
+                    
+                    
+                    
+                    <div class="class-status-bar">
+                        <div class="status-segment passed" style="flex: 14"></div>
+                        
+                        
+                        
+                    </div>
+                </div>
+                <table class="class-table">
+                    <thead>
+                        <tr>
+                            <th>Status</th>
+                            <th>Test Name</th>
+                            <th>Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> one </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> amplify 1 channel (512 samples) </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> amplify 2 channels (5 samples) </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> bypass </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> attenuate 3 channels (5 samples) </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> mute </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> invert </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> Process Module </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> Bypass Test </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> open test </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> PREPROCESSINGLAYER_COMPONENT_TEST_CASE_1 </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> PREPROCESSINGLAYER_COMPONENT_TEST_CASE_2 </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> PREPROCESSINGLAYER_COMPONENT_TEST_CASE_3 </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                        <tr class="passed" data-status="passed">
+                            <td>
+                                <span class="status-badge passed">passed</span>
+                            </td>
+                            <td>
+                                <strong> open test </strong>
+                                
+                                
+                            </td>
+                            <td class="time">0.0s</td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            
+        </div>
+        
+        <footer>
+            Generated by <a href="https://github.com/gorkalertxundi/junit2report" target="_blank" style="color: #60a5fa; text-decoration: none;">junit2report</a> • 14 tests executed in 0.0s
+        </footer>
+    </div>
+    
+    <script>
+        let currentStatusFilter = 'all';
+        
+        function toggleClass(headerElement) {
+            const classDiv = headerElement.closest('.test-class');
+            const table = classDiv.querySelector('.class-table');
+            
+            headerElement.classList.toggle('collapsed');
+            table.style.display = headerElement.classList.contains('collapsed') ? 'none' : '';
+        }
+        
+        function searchTests() {
+            const searchInput = document.getElementById('searchInput').value.toLowerCase();
+            const classGroups = document.querySelectorAll('.test-class');
+            
+            classGroups.forEach(classDiv => {
+                const classHeader = classDiv.querySelector('.class-header strong');
+                const className = classHeader.textContent.toLowerCase();
+                const rows = classDiv.querySelectorAll('.class-table tbody tr');
+                let visibleCount = 0;
+                
+                rows.forEach(row => {
+                    const testName = row.querySelector('strong').textContent.toLowerCase();
+                    const matchesSearch = className.includes(searchInput) || testName.includes(searchInput);
+                    
+                    if (currentStatusFilter === 'all') {
+                        row.style.display = matchesSearch ? '' : 'none';
+                        if (matchesSearch) visibleCount++;
+                    } else if (currentStatusFilter === 'failed') {
+                        const matchesStatus = row.dataset.status === 'failed' || row.dataset.status === 'error';
+                        row.style.display = (matchesStatus && matchesSearch) ? '' : 'none';
+                        if (matchesStatus && matchesSearch) visibleCount++;
+                    } else {
+                        const matchesStatus = row.dataset.status === currentStatusFilter;
+                        row.style.display = (matchesStatus && matchesSearch) ? '' : 'none';
+                        if (matchesStatus && matchesSearch) visibleCount++;
+                    }
+                });
+                
+                classDiv.style.display = visibleCount > 0 ? '' : 'none';
+            });
+        }
+        
+        function filterTests(status) {
+            currentStatusFilter = status;
+            const classGroups = document.querySelectorAll('.test-class');
+            const buttons = document.querySelectorAll('.filter-btn');
+            
+            // Update button states
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Apply both status filter and search
+            searchTests();
+        }
+    </script>
+</body>
+</html>

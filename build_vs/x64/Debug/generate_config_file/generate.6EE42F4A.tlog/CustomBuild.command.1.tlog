@@ -1,0 +1,32 @@
+^D:\DSP-AUDIO-PROJECT\BUILD_VS\CMAKEFILES\33A5587336DE32711C82DF558C55C376\CONFIG.BIN.RULE
+setlocal
+cd D:\dsp-audio-project
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\dsp-audio-project\build_vs\Debug\config_generator.exe
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DSP-AUDIO-PROJECT\BUILD_VS\CMAKEFILES\3EB6891A01F1D4384A7649474770C681\GENERATE_CONFIG_FILE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\DSP-AUDIO-PROJECT\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/dsp-audio-project -BD:/dsp-audio-project/build_vs --check-stamp-file D:/dsp-audio-project/build_vs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,9 @@
+D:\dsp-audio-project\build_vs\Debug\sndfile.dll
+D:\dsp-audio-project\build_vs\Debug\vorbisenc.dll
+D:\dsp-audio-project\build_vs\Debug\vorbis.dll
+D:\dsp-audio-project\build_vs\Debug\ogg.dll
+D:\dsp-audio-project\build_vs\Debug\FLAC.dll
+D:\dsp-audio-project\build_vs\Debug\opus.dll
+D:\dsp-audio-project\build_vs\Debug\mpg123.dll
+D:\dsp-audio-project\build_vs\Debug\libmp3lame.DLL
+D:\dsp-audio-project\build_vs\dsp_test.dir\Debug\dsp_test.vcxproj.Up2Date

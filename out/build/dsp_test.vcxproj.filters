@@ -4,6 +4,12 @@
     <ClCompile Include="D:\dsp-audio-project\src\main_test.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="D:\dsp-audio-project\src\config_loader.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\dsp-audio-project\src\checksum.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="D:\dsp-audio-project\src\pipeline.c">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -29,6 +35,9 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="D:\dsp-audio-project\src\limiter.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\dsp-audio-project\src\preset.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

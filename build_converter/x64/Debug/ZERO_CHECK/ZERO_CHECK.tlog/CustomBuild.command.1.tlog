@@ -1,0 +1,10 @@
+^D:\DSP-AUDIO-PROJECT\BUILD_CONVERTER\CMAKEFILES\CBA59202DC25860B9D336B7772849630\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/dsp-audio-project/converter -BD:/dsp-audio-project/build_converter --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/dsp-audio-project/build_converter/CUnitXmlToHtmlConverter.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

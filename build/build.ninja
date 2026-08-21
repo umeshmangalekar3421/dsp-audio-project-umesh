@@ -47,16 +47,34 @@ cmake_ninja_workdir = D$:/dsp-audio-project/build/
 #############################################
 # Order-only phony target for dsp_test
 
-build cmake_object_order_depends_target_dsp_test: phony || .
+build cmake_object_order_depends_target_dsp_test: phony || generate_config_file
 
 build CMakeFiles/dsp_test.dir/src/main_test.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/main_test.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
   DEP_FILE = CMakeFiles\dsp_test.dir\src\main_test.c.obj.d
+  FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g -include "D:/dsp-audio-project/build/print_config_wrapper.h"
+  INCLUDES = -ID:/dsp-audio-project/inc
+  OBJECT_DIR = CMakeFiles\dsp_test.dir
+  OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
+
+build CMakeFiles/dsp_test.dir/src/config_loader.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/config_loader.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
+  DEP_FILE = CMakeFiles\dsp_test.dir\src\config_loader.c.obj.d
+  FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
+  INCLUDES = -ID:/dsp-audio-project/inc
+  OBJECT_DIR = CMakeFiles\dsp_test.dir
+  OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
+
+build CMakeFiles/dsp_test.dir/src/checksum.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/checksum.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
+  DEP_FILE = CMakeFiles\dsp_test.dir\src\checksum.c.obj.d
   FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
   INCLUDES = -ID:/dsp-audio-project/inc
   OBJECT_DIR = CMakeFiles\dsp_test.dir
   OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
 
 build CMakeFiles/dsp_test.dir/src/pipeline.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/pipeline.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
   DEP_FILE = CMakeFiles\dsp_test.dir\src\pipeline.c.obj.d
   FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
   INCLUDES = -ID:/dsp-audio-project/inc
@@ -64,6 +82,7 @@ build CMakeFiles/dsp_test.dir/src/pipeline.c.obj: C_COMPILER__dsp_test_unscanned
   OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
 
 build CMakeFiles/dsp_test.dir/src/biquad.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/biquad.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
   DEP_FILE = CMakeFiles\dsp_test.dir\src\biquad.c.obj.d
   FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
   INCLUDES = -ID:/dsp-audio-project/inc
@@ -71,6 +90,7 @@ build CMakeFiles/dsp_test.dir/src/biquad.c.obj: C_COMPILER__dsp_test_unscanned_D
   OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
 
 build CMakeFiles/dsp_test.dir/src/low_pass.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/low_pass.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
   DEP_FILE = CMakeFiles\dsp_test.dir\src\low_pass.c.obj.d
   FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
   INCLUDES = -ID:/dsp-audio-project/inc
@@ -78,6 +98,7 @@ build CMakeFiles/dsp_test.dir/src/low_pass.c.obj: C_COMPILER__dsp_test_unscanned
   OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
 
 build CMakeFiles/dsp_test.dir/src/band_pass.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/band_pass.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
   DEP_FILE = CMakeFiles\dsp_test.dir\src\band_pass.c.obj.d
   FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
   INCLUDES = -ID:/dsp-audio-project/inc
@@ -85,6 +106,7 @@ build CMakeFiles/dsp_test.dir/src/band_pass.c.obj: C_COMPILER__dsp_test_unscanne
   OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
 
 build CMakeFiles/dsp_test.dir/src/high_pass.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/high_pass.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
   DEP_FILE = CMakeFiles\dsp_test.dir\src\high_pass.c.obj.d
   FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
   INCLUDES = -ID:/dsp-audio-project/inc
@@ -92,6 +114,7 @@ build CMakeFiles/dsp_test.dir/src/high_pass.c.obj: C_COMPILER__dsp_test_unscanne
   OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
 
 build CMakeFiles/dsp_test.dir/src/equalizer.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/equalizer.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
   DEP_FILE = CMakeFiles\dsp_test.dir\src\equalizer.c.obj.d
   FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
   INCLUDES = -ID:/dsp-audio-project/inc
@@ -99,6 +122,7 @@ build CMakeFiles/dsp_test.dir/src/equalizer.c.obj: C_COMPILER__dsp_test_unscanne
   OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
 
 build CMakeFiles/dsp_test.dir/src/gain.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/gain.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
   DEP_FILE = CMakeFiles\dsp_test.dir\src\gain.c.obj.d
   FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
   INCLUDES = -ID:/dsp-audio-project/inc
@@ -106,6 +130,7 @@ build CMakeFiles/dsp_test.dir/src/gain.c.obj: C_COMPILER__dsp_test_unscanned_Deb
   OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
 
 build CMakeFiles/dsp_test.dir/src/delay.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/delay.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
   DEP_FILE = CMakeFiles\dsp_test.dir\src\delay.c.obj.d
   FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
   INCLUDES = -ID:/dsp-audio-project/inc
@@ -113,7 +138,16 @@ build CMakeFiles/dsp_test.dir/src/delay.c.obj: C_COMPILER__dsp_test_unscanned_De
   OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
 
 build CMakeFiles/dsp_test.dir/src/limiter.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/limiter.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
   DEP_FILE = CMakeFiles\dsp_test.dir\src\limiter.c.obj.d
+  FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
+  INCLUDES = -ID:/dsp-audio-project/inc
+  OBJECT_DIR = CMakeFiles\dsp_test.dir
+  OBJECT_FILE_DIR = CMakeFiles\dsp_test.dir\src
+
+build CMakeFiles/dsp_test.dir/src/preset.c.obj: C_COMPILER__dsp_test_unscanned_Debug D$:/dsp-audio-project/src/preset.c || cmake_object_order_depends_target_dsp_test
+  DEFINES = -DCONFIG_FILE_PATH=\"D:/dsp-audio-project/config.bin\"
+  DEP_FILE = CMakeFiles\dsp_test.dir\src\preset.c.obj.d
   FLAGS = -g -std=gnu11 -Wall -Wextra -pedantic -g
   INCLUDES = -ID:/dsp-audio-project/inc
   OBJECT_DIR = CMakeFiles\dsp_test.dir
@@ -127,16 +161,64 @@ build CMakeFiles/dsp_test.dir/src/limiter.c.obj: C_COMPILER__dsp_test_unscanned_
 #############################################
 # Link the executable dsp_test.exe
 
-build dsp_test.exe: C_EXECUTABLE_LINKER__dsp_test_Debug CMakeFiles/dsp_test.dir/src/main_test.c.obj CMakeFiles/dsp_test.dir/src/pipeline.c.obj CMakeFiles/dsp_test.dir/src/biquad.c.obj CMakeFiles/dsp_test.dir/src/low_pass.c.obj CMakeFiles/dsp_test.dir/src/band_pass.c.obj CMakeFiles/dsp_test.dir/src/high_pass.c.obj CMakeFiles/dsp_test.dir/src/equalizer.c.obj CMakeFiles/dsp_test.dir/src/gain.c.obj CMakeFiles/dsp_test.dir/src/delay.c.obj CMakeFiles/dsp_test.dir/src/limiter.c.obj
+build dsp_test.exe: C_EXECUTABLE_LINKER__dsp_test_Debug CMakeFiles/dsp_test.dir/src/main_test.c.obj CMakeFiles/dsp_test.dir/src/config_loader.c.obj CMakeFiles/dsp_test.dir/src/checksum.c.obj CMakeFiles/dsp_test.dir/src/pipeline.c.obj CMakeFiles/dsp_test.dir/src/biquad.c.obj CMakeFiles/dsp_test.dir/src/low_pass.c.obj CMakeFiles/dsp_test.dir/src/band_pass.c.obj CMakeFiles/dsp_test.dir/src/high_pass.c.obj CMakeFiles/dsp_test.dir/src/equalizer.c.obj CMakeFiles/dsp_test.dir/src/gain.c.obj CMakeFiles/dsp_test.dir/src/delay.c.obj CMakeFiles/dsp_test.dir/src/limiter.c.obj CMakeFiles/dsp_test.dir/src/preset.c.obj || generate_config_file
   FLAGS = -g
-  LINK_FLAGS = /SUBSYSTEM:CONSOLE
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\dsp_test.dir
-  POST_BUILD = cd .
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\dsp-audio-project\build && "C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different D:/dsp-audio-project/config.bin D:/dsp-audio-project/build"
   PRE_LINK = cd .
   TARGET_FILE = dsp_test.exe
   TARGET_IMPLIB = libdsp_test.dll.a
   TARGET_PDB = dsp_test.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target config_generator
+
+
+#############################################
+# Order-only phony target for config_generator
+
+build cmake_object_order_depends_target_config_generator: phony || .
+
+build CMakeFiles/config_generator.dir/src/config_generator.c.obj: C_COMPILER__config_generator_unscanned_Debug D$:/dsp-audio-project/src/config_generator.c || cmake_object_order_depends_target_config_generator
+  DEFINES = -DBP_S1_A1=-1.66451047f -DBP_S1_A2=0.75016988f -DBP_S1_B0=0.12491506f -DBP_S1_B1=0.00000000f -DBP_S1_B2=-0.12491506f -DBP_S2_A1=-1.79592677f -DBP_S2_A2=0.88834915f -DBP_S2_B0=0.05582542f -DBP_S2_B1=0.00000000f -DBP_S2_B2=-0.05582542f -DHP_S1_A1=-0.85540037f -DHP_S1_A2=0.20971880f -DHP_S1_B0=0.51627979f -DHP_S1_B1=-1.03255959f -DHP_S1_B2=0.51627979f -DHP_S2_A1=-1.11303657f -DHP_S2_A2=0.57407142f -DHP_S2_B0=0.67177700f -DHP_S2_B1=-1.34355400f -DHP_S2_B2=0.67177700f -DLP_S1_A1=-1.79158896f -DLP_S1_A2=0.80409412f -DLP_S1_B0=0.00312629f -DLP_S1_B1=0.00625258f -DLP_S1_B2=0.00312629f -DLP_S2_A1=-1.90064888f -DLP_S2_A2=0.91391527f -DLP_S2_B0=0.00331660f -DLP_S2_B1=0.00663319f -DLP_S2_B2=0.00331660f -Dgenerate_config=main
+  DEP_FILE = CMakeFiles\config_generator.dir\src\config_generator.c.obj.d
+  FLAGS = -g -std=gnu11
+  INCLUDES = -ID:/dsp-audio-project/inc
+  OBJECT_DIR = CMakeFiles\config_generator.dir
+  OBJECT_FILE_DIR = CMakeFiles\config_generator.dir\src
+
+build CMakeFiles/config_generator.dir/src/checksum.c.obj: C_COMPILER__config_generator_unscanned_Debug D$:/dsp-audio-project/src/checksum.c || cmake_object_order_depends_target_config_generator
+  DEFINES = -DBP_S1_A1=-1.66451047f -DBP_S1_A2=0.75016988f -DBP_S1_B0=0.12491506f -DBP_S1_B1=0.00000000f -DBP_S1_B2=-0.12491506f -DBP_S2_A1=-1.79592677f -DBP_S2_A2=0.88834915f -DBP_S2_B0=0.05582542f -DBP_S2_B1=0.00000000f -DBP_S2_B2=-0.05582542f -DHP_S1_A1=-0.85540037f -DHP_S1_A2=0.20971880f -DHP_S1_B0=0.51627979f -DHP_S1_B1=-1.03255959f -DHP_S1_B2=0.51627979f -DHP_S2_A1=-1.11303657f -DHP_S2_A2=0.57407142f -DHP_S2_B0=0.67177700f -DHP_S2_B1=-1.34355400f -DHP_S2_B2=0.67177700f -DLP_S1_A1=-1.79158896f -DLP_S1_A2=0.80409412f -DLP_S1_B0=0.00312629f -DLP_S1_B1=0.00625258f -DLP_S1_B2=0.00312629f -DLP_S2_A1=-1.90064888f -DLP_S2_A2=0.91391527f -DLP_S2_B0=0.00331660f -DLP_S2_B1=0.00663319f -DLP_S2_B2=0.00331660f -Dgenerate_config=main
+  DEP_FILE = CMakeFiles\config_generator.dir\src\checksum.c.obj.d
+  FLAGS = -g -std=gnu11
+  INCLUDES = -ID:/dsp-audio-project/inc
+  OBJECT_DIR = CMakeFiles\config_generator.dir
+  OBJECT_FILE_DIR = CMakeFiles\config_generator.dir\src
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target config_generator
+
+
+#############################################
+# Link the executable config_generator.exe
+
+build config_generator.exe: C_EXECUTABLE_LINKER__config_generator_Debug CMakeFiles/config_generator.dir/src/config_generator.c.obj CMakeFiles/config_generator.dir/src/checksum.c.obj
+  FLAGS = -g
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\config_generator.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = config_generator.exe
+  TARGET_IMPLIB = libconfig_generator.dll.a
+  TARGET_PDB = config_generator.exe.dbg
+
+
+#############################################
+# Utility command for generate_config_file
+
+build generate_config_file: phony CMakeFiles/generate_config_file D$:/dsp-audio-project/config.bin config_generator.exe
 
 
 #############################################
@@ -162,8 +244,130 @@ build CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
 
 build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
+
+#############################################
+# Phony custom command for CMakeFiles\generate_config_file
+
+build CMakeFiles/generate_config_file | ${cmake_ninja_workdir}CMakeFiles/generate_config_file: phony D$:/dsp-audio-project/config.bin || config_generator.exe
+
+
+#############################################
+# Custom command for D:\dsp-audio-project\config.bin
+
+build D$:/dsp-audio-project/config.bin: CUSTOM_COMMAND config_generator.exe || config_generator.exe
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\dsp-audio-project && D:\dsp-audio-project\build\config_generator.exe"
+  DESC = Generating encrypted config.bin...
+  restat = 1
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# D:/dsp-audio-project/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for EXECUTABLE target GenerateAllureReport
+
+
+#############################################
+# Order-only phony target for GenerateAllureReport
+
+build cmake_object_order_depends_target_GenerateAllureReport: phony || .
+
+build converter/CMakeFiles/GenerateAllureReport.dir/__/runner_allure.c.obj: C_COMPILER__GenerateAllureReport_unscanned_Debug D$:/dsp-audio-project/build/runner_allure.c || cmake_object_order_depends_target_GenerateAllureReport
+  DEP_FILE = converter\CMakeFiles\GenerateAllureReport.dir\__\runner_allure.c.obj.d
+  FLAGS = -g -std=gnu11
+  INCLUDES = -ID:/dsp-audio-project/inc
+  OBJECT_DIR = converter\CMakeFiles\GenerateAllureReport.dir
+  OBJECT_FILE_DIR = converter\CMakeFiles\GenerateAllureReport.dir\__
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target GenerateAllureReport
+
+
+#############################################
+# Link the executable converter\GenerateAllureReport.exe
+
+build converter/GenerateAllureReport.exe: C_EXECUTABLE_LINKER__GenerateAllureReport_Debug converter/CMakeFiles/GenerateAllureReport.dir/__/runner_allure.c.obj
+  FLAGS = -g
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = converter\CMakeFiles\GenerateAllureReport.dir
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\dsp-audio-project\build\converter && "C:\Program Files\CMake\bin\cmake.exe" -E remove_directory D:/dsp-audio-project/build/allure-results && "C:\Program Files\CMake\bin\cmake.exe" -E make_directory D:/dsp-audio-project/build/allure-results && "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\python3.11.exe" D:/dsp-audio-project/converter/cunit_to_junit.py D:/dsp-audio-project/converter/TestAutomated-Results.xml D:/dsp-audio-project/converter/output/Converted-JUnit-Results.xml && "C:\Program Files\CMake\bin\cmake.exe" -E copy D:/dsp-audio-project/converter/output/Converted-JUnit-Results.xml D:/dsp-audio-project/build/allure-results/test-results.xml && C:\Users\Umesh\scoop\shims\allure generate D:/dsp-audio-project/build/allure-results --clean -o D:/dsp-audio-project/converter/output/allure-report"
+  PRE_LINK = cd .
+  TARGET_FILE = converter\GenerateAllureReport.exe
+  TARGET_IMPLIB = converter\libGenerateAllureReport.dll.a
+  TARGET_PDB = GenerateAllureReport.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target GenerateJunit2Report
+
+
+#############################################
+# Order-only phony target for GenerateJunit2Report
+
+build cmake_object_order_depends_target_GenerateJunit2Report: phony || .
+
+build converter/CMakeFiles/GenerateJunit2Report.dir/__/runner_junit2.c.obj: C_COMPILER__GenerateJunit2Report_unscanned_Debug D$:/dsp-audio-project/build/runner_junit2.c || cmake_object_order_depends_target_GenerateJunit2Report
+  DEP_FILE = converter\CMakeFiles\GenerateJunit2Report.dir\__\runner_junit2.c.obj.d
+  FLAGS = -g -std=gnu11
+  INCLUDES = -ID:/dsp-audio-project/inc
+  OBJECT_DIR = converter\CMakeFiles\GenerateJunit2Report.dir
+  OBJECT_FILE_DIR = converter\CMakeFiles\GenerateJunit2Report.dir\__
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target GenerateJunit2Report
+
+
+#############################################
+# Link the executable converter\GenerateJunit2Report.exe
+
+build converter/GenerateJunit2Report.exe: C_EXECUTABLE_LINKER__GenerateJunit2Report_Debug converter/CMakeFiles/GenerateJunit2Report.dir/__/runner_junit2.c.obj
+  FLAGS = -g
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = converter\CMakeFiles\GenerateJunit2Report.dir
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\dsp-audio-project\build\converter && "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\python3.11.exe" D:/dsp-audio-project/converter/cunit_to_junit.py D:/dsp-audio-project/converter/TestAutomated-Results.xml D:/dsp-audio-project/converter/output/Converted-JUnit-Results.xml && "C:\Program Files\CMake\bin\cmake.exe" -E env PYTHONIOENCODING=utf-8 C:/Users/Umesh/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts/junit2report.exe D:/dsp-audio-project/converter/output/Converted-JUnit-Results.xml -o D:/dsp-audio-project/converter/output/TestAutomated-Junit2Report.html --template dark --title "CUnit Automated Test Execution""
+  PRE_LINK = cd .
+  TARGET_FILE = converter\GenerateJunit2Report.exe
+  TARGET_IMPLIB = converter\libGenerateJunit2Report.dll.a
+  TARGET_PDB = GenerateJunit2Report.exe.dbg
+
+
+#############################################
+# Utility command for edit_cache
+
+build converter/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\dsp-audio-project\build\converter && "C:\Program Files\CMake\bin\cmake-gui.exe" -SD:\dsp-audio-project -BD:\dsp-audio-project\build"
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build converter/edit_cache: phony converter/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build converter/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\dsp-audio-project\build\converter && "C:\Program Files\CMake\bin\cmake.exe" --regenerate-during-build -SD:\dsp-audio-project -BD:\dsp-audio-project\build"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build converter/rebuild_cache: phony converter/CMakeFiles/rebuild_cache.util
+
 # =============================================================================
 # Target aliases.
+
+build GenerateAllureReport: phony converter/GenerateAllureReport.exe
+
+build GenerateAllureReport.exe: phony converter/GenerateAllureReport.exe
+
+build GenerateJunit2Report: phony converter/GenerateJunit2Report.exe
+
+build GenerateJunit2Report.exe: phony converter/GenerateJunit2Report.exe
+
+build config_generator: phony config_generator.exe
 
 build dsp_test: phony dsp_test.exe
 
@@ -175,7 +379,14 @@ build dsp_test: phony dsp_test.exe
 #############################################
 # Folder: D:/dsp-audio-project/build
 
-build all: phony dsp_test.exe
+build all: phony dsp_test.exe config_generator.exe converter/all
+
+# =============================================================================
+
+#############################################
+# Folder: D:/dsp-audio-project/build/converter
+
+build converter/all: phony converter/GenerateAllureReport.exe converter/GenerateJunit2Report.exe
 
 # =============================================================================
 # Built-in targets
@@ -184,14 +395,14 @@ build all: phony dsp_test.exe
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja: RERUN_CMAKE | C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeCInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeRCInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Linker/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Linker/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-Initialize.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-windres.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/3.31.9/CMakeCCompiler.cmake CMakeFiles/3.31.9/CMakeRCCompiler.cmake CMakeFiles/3.31.9/CMakeSystem.cmake D$:/dsp-audio-project/CMakeLists.txt
+build build.ninja: RERUN_CMAKE | C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeCInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeRCInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/FindPackageMessage.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/FindPython3.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/FindPython/Support.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Linker/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Linker/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-Initialize.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-windres.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/3.31.9/CMakeCCompiler.cmake CMakeFiles/3.31.9/CMakeRCCompiler.cmake CMakeFiles/3.31.9/CMakeSystem.cmake D$:/dsp-audio-project/CMakeLists.txt D$:/dsp-audio-project/converter/CMakeLists.txt D$:/dsp-audio-project/src/git_timeline_gui.py
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeCInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeRCInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Linker/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Linker/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-Initialize.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-windres.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/3.31.9/CMakeCCompiler.cmake CMakeFiles/3.31.9/CMakeRCCompiler.cmake CMakeFiles/3.31.9/CMakeSystem.cmake D$:/dsp-audio-project/CMakeLists.txt: phony
+build C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeCInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeRCInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Compiler/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/FindPackageMessage.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/FindPython3.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/FindPython/Support.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Linker/GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Linker/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU-C.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-GNU.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-Initialize.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows-windres.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/Windows.cmake C$:/Program$ Files/CMake/share/cmake-3.31/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/3.31.9/CMakeCCompiler.cmake CMakeFiles/3.31.9/CMakeRCCompiler.cmake CMakeFiles/3.31.9/CMakeSystem.cmake D$:/dsp-audio-project/CMakeLists.txt D$:/dsp-audio-project/converter/CMakeLists.txt D$:/dsp-audio-project/src/git_timeline_gui.py: phony
 
 
 #############################################

@@ -1,3 +1,9 @@
 D:/dsp-audio-project/build/CMakeFiles/dsp_test.dir
+D:/dsp-audio-project/build/CMakeFiles/config_generator.dir
+D:/dsp-audio-project/build/CMakeFiles/generate_config_file.dir
 D:/dsp-audio-project/build/CMakeFiles/edit_cache.dir
 D:/dsp-audio-project/build/CMakeFiles/rebuild_cache.dir
+D:/dsp-audio-project/build/converter/CMakeFiles/GenerateAllureReport.dir
+D:/dsp-audio-project/build/converter/CMakeFiles/GenerateJunit2Report.dir
+D:/dsp-audio-project/build/converter/CMakeFiles/edit_cache.dir
+D:/dsp-audio-project/build/converter/CMakeFiles/rebuild_cache.dir

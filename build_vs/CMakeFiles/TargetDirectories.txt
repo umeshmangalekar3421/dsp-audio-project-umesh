@@ -1,0 +1,8 @@
+D:/dsp-audio-project/build_vs/CMakeFiles/dsp_test.dir
+D:/dsp-audio-project/build_vs/CMakeFiles/config_generator.dir
+D:/dsp-audio-project/build_vs/CMakeFiles/generate_config_file.dir
+D:/dsp-audio-project/build_vs/CMakeFiles/ALL_BUILD.dir
+D:/dsp-audio-project/build_vs/CMakeFiles/ZERO_CHECK.dir
+D:/dsp-audio-project/build_vs/converter/CMakeFiles/GenerateAllureReport.dir
+D:/dsp-audio-project/build_vs/converter/CMakeFiles/GenerateJunit2Report.dir
+D:/dsp-audio-project/build_vs/converter/CMakeFiles/ALL_BUILD.dir

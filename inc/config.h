@@ -25,7 +25,7 @@
 // ================= MASTER GAIN =================
 
 // Overall output gain in dB
-#define GLOBAL_GAIN_DB         3.0f
+#define GLOBAL_GAIN_DB         6.3f
 
 
 // ================= EQUALIZER SETTINGS =================

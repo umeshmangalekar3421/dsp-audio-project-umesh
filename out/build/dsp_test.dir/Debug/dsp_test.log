@@ -1,14 +1,6 @@
-﻿  main_test.c
-  pipeline.c
-  biquad.c
-  low_pass.c
-  band_pass.c
-  high_pass.c
-  equalizer.c
-  gain.c
-  delay.c
-  limiter.c
-  Generating Code...
+﻿  Building Custom Rule D:/dsp-audio-project/CMakeLists.txt
+  main_test.c
   dsp_test.vcxproj -> D:\dsp-audio-project\out\build\Debug\dsp_test.exe
   'pwsh.exe' is not recognized as an internal or external command,
   operable program or batch file.
+  Copying config.bin to target build directory...

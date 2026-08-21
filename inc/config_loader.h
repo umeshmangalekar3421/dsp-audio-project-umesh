@@ -3,9 +3,21 @@
 
 #include "audio_config.h"
 
-/* Load encrypted config.bin, decrypt it,
- * and populate audio_config_t structure.
- */
-int config_load(audio_config_t *config);
+/* ============================================================
+ * CONFIGURATION LOADER
+ * ============================================================
+ * Loads, validates via checksum, and decrypts the encrypted 
+ * audio configuration file (config.bin).
+ *
+ * Parameters:
+ *      config -> Pointer to audio_config_t structure where 
+ *                decrypted settings will be loaded.
+ *
+ * Returns:
+ *       0 -> Success
+ *      -1 -> Failure (File I/O error or checksum mismatch)
+ * ============================================================ */
 
-#endif
+int load_config(audio_config_t *config);
+
+#endif /* CONFIG_LOADER_H */

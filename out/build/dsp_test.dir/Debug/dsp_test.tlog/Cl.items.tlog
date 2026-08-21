@@ -1,4 +1,6 @@
 D:\dsp-audio-project\src\main_test.c;D:\dsp-audio-project\out\build\dsp_test.dir\Debug\main_test.obj
+D:\dsp-audio-project\src\config_loader.c;D:\dsp-audio-project\out\build\dsp_test.dir\Debug\config_loader.obj
+D:\dsp-audio-project\src\checksum.c;D:\dsp-audio-project\out\build\dsp_test.dir\Debug\checksum.obj
 D:\dsp-audio-project\src\pipeline.c;D:\dsp-audio-project\out\build\dsp_test.dir\Debug\pipeline.obj
 D:\dsp-audio-project\src\biquad.c;D:\dsp-audio-project\out\build\dsp_test.dir\Debug\biquad.obj
 D:\dsp-audio-project\src\low_pass.c;D:\dsp-audio-project\out\build\dsp_test.dir\Debug\low_pass.obj
@@ -8,3 +10,4 @@ D:\dsp-audio-project\src\equalizer.c;D:\dsp-audio-project\out\build\dsp_test.dir
 D:\dsp-audio-project\src\gain.c;D:\dsp-audio-project\out\build\dsp_test.dir\Debug\gain.obj
 D:\dsp-audio-project\src\delay.c;D:\dsp-audio-project\out\build\dsp_test.dir\Debug\delay.obj
 D:\dsp-audio-project\src\limiter.c;D:\dsp-audio-project\out\build\dsp_test.dir\Debug\limiter.obj
+D:\dsp-audio-project\src\preset.c;D:\dsp-audio-project\out\build\dsp_test.dir\Debug\preset.obj

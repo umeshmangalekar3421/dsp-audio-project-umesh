@@ -15,6 +15,9 @@
 ########################
 
 //Path to a program.
+ALLURE_EXECUTABLE:FILEPATH=C:/Users/Umesh/scoop/shims/allure
+
+//Path to a program.
 CMAKE_ADDR2LINE:FILEPATH=C:/MinGW/bin/addr2line.exe
 
 //Path to a program.
@@ -209,14 +212,20 @@ CMAKE_STRIP:FILEPATH=C:/MinGW/bin/strip.exe
 //Path to a program.
 CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
 
-//Vcpkg toolchain file
-CMAKE_TOOLCHAIN_FILE:STRING=C:/vcpkg/scripts/buildsystems/vcpkg.cmake
-
 //If this value is on, makefiles will be generated without the
 // .SILENT directive, and all commands will be echoed to the console
 // during the make.  This is useful for debugging only. With Visual
 // Studio IDE projects all commands are done without /nologo.
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
+
+//Value Computed by CMake
+CUnitXmlToHtmlConverter_BINARY_DIR:STATIC=D:/dsp-audio-project/build/converter
+
+//Value Computed by CMake
+CUnitXmlToHtmlConverter_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+CUnitXmlToHtmlConverter_SOURCE_DIR:STATIC=D:/dsp-audio-project/converter
 
 //Value Computed by CMake
 DSP_Audio_Project_BINARY_DIR:STATIC=D:/dsp-audio-project/build
@@ -227,8 +236,17 @@ DSP_Audio_Project_IS_TOP_LEVEL:STATIC=ON
 //Value Computed by CMake
 DSP_Audio_Project_SOURCE_DIR:STATIC=D:/dsp-audio-project
 
-//The directory containing a CMake configuration file for SndFile.
-SndFile_DIR:PATH=SndFile_DIR-NOTFOUND
+//Enable Git Timeline & WinMerge Tool after execution
+ENABLE_WINMERGE_TIMELINE:BOOL=OFF
+
+//Enable generation of Allure HTML Report
+GENERATE_ALLURE_REPORT:BOOL=ON
+
+//Enable generation of Custom Python HTML Report
+GENERATE_CUSTOM_PYTHON_REPORT:BOOL=OFF
+
+//Enable generation of junit2report HTML Report
+GENERATE_JUNIT2_REPORT:BOOL=ON
 
 
 ########################
@@ -319,7 +337,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=1
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=2
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
@@ -375,4 +393,19 @@ CMAKE_STRIP-ADVANCED:INTERNAL=1
 CMAKE_TAPI-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_VERBOSE_MAKEFILE
 CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
+//Details about finding Python3
+FIND_PACKAGE_MESSAGE_DETAILS_Python3:INTERNAL=[C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0/python3.11.exe][cfound components: Interpreter ][v3.11.9()]
+//Compiler reason failure
+_Python3_Compiler_REASON_FAILURE:INTERNAL=
+//Development reason failure
+_Python3_Development_REASON_FAILURE:INTERNAL=
+//Path to a program.
+_Python3_EXECUTABLE:INTERNAL=C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0/python3.11.exe
+//Path to a program.
+_Python3_EXECUTABLE_DEBUG:INTERNAL=_Python3_EXECUTABLE_DEBUG-NOTFOUND
+//Python3 Properties
+_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;11;9;32;64;<none>;cp311-win_amd64;;C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib;C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib;C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\site-packages;C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\site-packages
+_Python3_INTERPRETER_SIGNATURE:INTERNAL=6e4e68d381310b7e1c5d85cde951a611
+//NumPy reason failure
+_Python3_NumPy_REASON_FAILURE:INTERNAL=
 

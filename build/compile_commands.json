@@ -1,62 +1,104 @@
 [
 {
   "directory": "D:/dsp-audio-project/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\main_test.c.obj -c D:\\dsp-audio-project\\src\\main_test.c",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -include \"D:/dsp-audio-project/build/print_config_wrapper.h\" -o CMakeFiles\\dsp_test.dir\\src\\main_test.c.obj -c D:\\dsp-audio-project\\src\\main_test.c",
   "file": "D:\\dsp-audio-project\\src\\main_test.c",
   "output": "CMakeFiles\\dsp_test.dir\\src\\main_test.c.obj"
 },
 {
   "directory": "D:/dsp-audio-project/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\pipeline.c.obj -c D:\\dsp-audio-project\\src\\pipeline.c",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\config_loader.c.obj -c D:\\dsp-audio-project\\src\\config_loader.c",
+  "file": "D:\\dsp-audio-project\\src\\config_loader.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\config_loader.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\checksum.c.obj -c D:\\dsp-audio-project\\src\\checksum.c",
+  "file": "D:\\dsp-audio-project\\src\\checksum.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\checksum.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\pipeline.c.obj -c D:\\dsp-audio-project\\src\\pipeline.c",
   "file": "D:\\dsp-audio-project\\src\\pipeline.c",
   "output": "CMakeFiles\\dsp_test.dir\\src\\pipeline.c.obj"
 },
 {
   "directory": "D:/dsp-audio-project/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\biquad.c.obj -c D:\\dsp-audio-project\\src\\biquad.c",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\biquad.c.obj -c D:\\dsp-audio-project\\src\\biquad.c",
   "file": "D:\\dsp-audio-project\\src\\biquad.c",
   "output": "CMakeFiles\\dsp_test.dir\\src\\biquad.c.obj"
 },
 {
   "directory": "D:/dsp-audio-project/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\low_pass.c.obj -c D:\\dsp-audio-project\\src\\low_pass.c",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\low_pass.c.obj -c D:\\dsp-audio-project\\src\\low_pass.c",
   "file": "D:\\dsp-audio-project\\src\\low_pass.c",
   "output": "CMakeFiles\\dsp_test.dir\\src\\low_pass.c.obj"
 },
 {
   "directory": "D:/dsp-audio-project/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\band_pass.c.obj -c D:\\dsp-audio-project\\src\\band_pass.c",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\band_pass.c.obj -c D:\\dsp-audio-project\\src\\band_pass.c",
   "file": "D:\\dsp-audio-project\\src\\band_pass.c",
   "output": "CMakeFiles\\dsp_test.dir\\src\\band_pass.c.obj"
 },
 {
   "directory": "D:/dsp-audio-project/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\high_pass.c.obj -c D:\\dsp-audio-project\\src\\high_pass.c",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\high_pass.c.obj -c D:\\dsp-audio-project\\src\\high_pass.c",
   "file": "D:\\dsp-audio-project\\src\\high_pass.c",
   "output": "CMakeFiles\\dsp_test.dir\\src\\high_pass.c.obj"
 },
 {
   "directory": "D:/dsp-audio-project/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\equalizer.c.obj -c D:\\dsp-audio-project\\src\\equalizer.c",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\equalizer.c.obj -c D:\\dsp-audio-project\\src\\equalizer.c",
   "file": "D:\\dsp-audio-project\\src\\equalizer.c",
   "output": "CMakeFiles\\dsp_test.dir\\src\\equalizer.c.obj"
 },
 {
   "directory": "D:/dsp-audio-project/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\gain.c.obj -c D:\\dsp-audio-project\\src\\gain.c",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\gain.c.obj -c D:\\dsp-audio-project\\src\\gain.c",
   "file": "D:\\dsp-audio-project\\src\\gain.c",
   "output": "CMakeFiles\\dsp_test.dir\\src\\gain.c.obj"
 },
 {
   "directory": "D:/dsp-audio-project/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\delay.c.obj -c D:\\dsp-audio-project\\src\\delay.c",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\delay.c.obj -c D:\\dsp-audio-project\\src\\delay.c",
   "file": "D:\\dsp-audio-project\\src\\delay.c",
   "output": "CMakeFiles\\dsp_test.dir\\src\\delay.c.obj"
 },
 {
   "directory": "D:/dsp-audio-project/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\limiter.c.obj -c D:\\dsp-audio-project\\src\\limiter.c",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\limiter.c.obj -c D:\\dsp-audio-project\\src\\limiter.c",
   "file": "D:\\dsp-audio-project\\src\\limiter.c",
   "output": "CMakeFiles\\dsp_test.dir\\src\\limiter.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DCONFIG_FILE_PATH=\\\"D:/dsp-audio-project/config.bin\\\" -ID:/dsp-audio-project/inc -g -std=gnu11 -Wall -Wextra -pedantic -g -o CMakeFiles\\dsp_test.dir\\src\\preset.c.obj -c D:\\dsp-audio-project\\src\\preset.c",
+  "file": "D:\\dsp-audio-project\\src\\preset.c",
+  "output": "CMakeFiles\\dsp_test.dir\\src\\preset.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DBP_S1_A1=-1.66451047f -DBP_S1_A2=0.75016988f -DBP_S1_B0=0.12491506f -DBP_S1_B1=0.00000000f -DBP_S1_B2=-0.12491506f -DBP_S2_A1=-1.79592677f -DBP_S2_A2=0.88834915f -DBP_S2_B0=0.05582542f -DBP_S2_B1=0.00000000f -DBP_S2_B2=-0.05582542f -DHP_S1_A1=-0.85540037f -DHP_S1_A2=0.20971880f -DHP_S1_B0=0.51627979f -DHP_S1_B1=-1.03255959f -DHP_S1_B2=0.51627979f -DHP_S2_A1=-1.11303657f -DHP_S2_A2=0.57407142f -DHP_S2_B0=0.67177700f -DHP_S2_B1=-1.34355400f -DHP_S2_B2=0.67177700f -DLP_S1_A1=-1.79158896f -DLP_S1_A2=0.80409412f -DLP_S1_B0=0.00312629f -DLP_S1_B1=0.00625258f -DLP_S1_B2=0.00312629f -DLP_S2_A1=-1.90064888f -DLP_S2_A2=0.91391527f -DLP_S2_B0=0.00331660f -DLP_S2_B1=0.00663319f -DLP_S2_B2=0.00331660f -Dgenerate_config=main -ID:/dsp-audio-project/inc -g -std=gnu11 -o CMakeFiles\\config_generator.dir\\src\\config_generator.c.obj -c D:\\dsp-audio-project\\src\\config_generator.c",
+  "file": "D:\\dsp-audio-project\\src\\config_generator.c",
+  "output": "CMakeFiles\\config_generator.dir\\src\\config_generator.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -DBP_S1_A1=-1.66451047f -DBP_S1_A2=0.75016988f -DBP_S1_B0=0.12491506f -DBP_S1_B1=0.00000000f -DBP_S1_B2=-0.12491506f -DBP_S2_A1=-1.79592677f -DBP_S2_A2=0.88834915f -DBP_S2_B0=0.05582542f -DBP_S2_B1=0.00000000f -DBP_S2_B2=-0.05582542f -DHP_S1_A1=-0.85540037f -DHP_S1_A2=0.20971880f -DHP_S1_B0=0.51627979f -DHP_S1_B1=-1.03255959f -DHP_S1_B2=0.51627979f -DHP_S2_A1=-1.11303657f -DHP_S2_A2=0.57407142f -DHP_S2_B0=0.67177700f -DHP_S2_B1=-1.34355400f -DHP_S2_B2=0.67177700f -DLP_S1_A1=-1.79158896f -DLP_S1_A2=0.80409412f -DLP_S1_B0=0.00312629f -DLP_S1_B1=0.00625258f -DLP_S1_B2=0.00312629f -DLP_S2_A1=-1.90064888f -DLP_S2_A2=0.91391527f -DLP_S2_B0=0.00331660f -DLP_S2_B1=0.00663319f -DLP_S2_B2=0.00331660f -Dgenerate_config=main -ID:/dsp-audio-project/inc -g -std=gnu11 -o CMakeFiles\\config_generator.dir\\src\\checksum.c.obj -c D:\\dsp-audio-project\\src\\checksum.c",
+  "file": "D:\\dsp-audio-project\\src\\checksum.c",
+  "output": "CMakeFiles\\config_generator.dir\\src\\checksum.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -o converter\\CMakeFiles\\GenerateAllureReport.dir\\__\\runner_allure.c.obj -c D:\\dsp-audio-project\\build\\runner_allure.c",
+  "file": "D:\\dsp-audio-project\\build\\runner_allure.c",
+  "output": "converter\\CMakeFiles\\GenerateAllureReport.dir\\__\\runner_allure.c.obj"
+},
+{
+  "directory": "D:/dsp-audio-project/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe -ID:/dsp-audio-project/inc -g -std=gnu11 -o converter\\CMakeFiles\\GenerateJunit2Report.dir\\__\\runner_junit2.c.obj -c D:\\dsp-audio-project\\build\\runner_junit2.c",
+  "file": "D:\\dsp-audio-project\\build\\runner_junit2.c",
+  "output": "converter\\CMakeFiles\\GenerateJunit2Report.dir\\__\\runner_junit2.c.obj"
 }
 ]

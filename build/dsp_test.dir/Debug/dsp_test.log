@@ -1,8 +1,18 @@
-﻿  Building Custom Rule D:/dsp-audio-project/CMakeLists.txt
-  band_pass.c
+﻿  main_test.c
+  config_loader.c
+  checksum.c
+  pipeline.c
   biquad.c
-  high_pass.c
   low_pass.c
-  main_test.c
+  band_pass.c
+  high_pass.c
+  equalizer.c
+  gain.c
+  delay.c
+  limiter.c
+  preset.c
   Generating Code...
-LINK : fatal error LNK1104: cannot open file 'm.lib'
+  dsp_test.vcxproj -> D:\dsp-audio-project\build\Debug\dsp_test.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
+  Copying config.bin to target build directory...
